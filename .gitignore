@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# Testing & Verification
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+
+# Supabase
+supabase/.temp/
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
+
+# Environment Secrets
+.env
+.env*.local
+!.env.example

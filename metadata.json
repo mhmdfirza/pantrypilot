@@ -1,0 +1,6 @@
+{
+  "name": "PantryPilot",
+  "description": "Aplikasi manajemen inventaris bahan makanan rumah tangga berbasis AI untuk identifikasi bahan, pemantauan kedaluwarsa, dan rekomendasi resep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
